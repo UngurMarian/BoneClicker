@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clicker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <div id="settingsMenu" class="settings-menu" style="display: none;">
+  <div class="settings-menu-content">
+    <span id="closeSettings" class="close-settings">&times;</span>
+    <h2>Settings</h2>
+    <div>
+    <label for="volumeSlider">Volume:</label>
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
+    </div>
+  </div>
+</div>
+  <body>
+    <main>
+      <div class="center-area">
+    <div id="counters" class="boneCounter">
+      <p id="bonesCounter" class="countfrfr">Bones: 0</p>
+    </div>
+    <img id="clickElement" class="clickElement" src="Assets/Bone.png" draggable="false"/>
+  </div>
+      <div class="sidebar" id="sidebar">
+        <div class="button-row">
+        <div class="SaveButton" id="saveButton">Save</div>
+        <img class="settings" id="settings" src="Assets/configuration (2).png"/>
+        </div>
+        <div class="ResetButton" id="resetButton">Reset</div>
+        <div class="upgrade1" id="upgrade1">
+          <h2 class="Upgrade1Elm">Skeleton</h2>
+          <p class="Upgrade1Elm" id="skeletonCost">Cost: 10</p>
+          
+          <p class="Upgrade1Elm" id="skeletonCounter">Skeletons: 0</p> 
+      </div>
+      <div class="upgrade2" id="upgrade2">
+          <h2 class="Upgrade1Elm">Zombie</h2>
+          <p class="Upgrade1Elm" id="ZombieCost">Cost: 30</p>
+          
+          <p class="Upgrade1Elm" id="ZombieCounter">Zombies: 0</p> 
+      </div>
+      <div class="upgrade3" id="upgrade3">
+          <h2 class="Upgrade1Elm">Ghoul</h2>
+          <p class="Upgrade1Elm" id="GhoulCost">Cost: 90</p>
+          
+          <p class="Upgrade1Elm" id="GhoulCounter">Ghouls: 0</p> 
+      </div>
+      <div class="upgrade4" id="upgrade4">
+          <h2 class="Upgrade1Elm">Death Knight</h2>
+          <p class="Upgrade1Elm" id="DeathKnightCost">Cost: 270</p>
+          
+          <p class="Upgrade1Elm" id="DeathKnightCounter">Death Knights: 0</p> 
+      </div>
+      </div>
+      </div>
+  <div class="bottomBar" id="bottomBar"></div>
+      </div>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
